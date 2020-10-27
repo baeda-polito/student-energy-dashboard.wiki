@@ -1,4 +1,4 @@
-The explore tab permits to perform preliminary exploration of data and manipulation.
+The Explore tab is a [sidebar](https://github.com/RobertoChiosa/BAEDA_data_analytics/wiki/Sidebar) item which permits to perform preliminary exploration of data and manipulation.
 
 It is organized into sub-tabs:
 
