@@ -1,0 +1,1 @@
+as all the other tabs this page is composed of two boxes
